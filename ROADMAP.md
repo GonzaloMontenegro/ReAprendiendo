@@ -5,21 +5,21 @@ Este documento registra el progreso a través del plan formativo. Cada etapa deb
 ---
 
 ## 📍 Estado General
-- **Etapa Actual:** Etapa 1 - Fundamentos de Python y Git
-- **Progreso:** En curso (Iniciando)
+- **Etapa Actual:** Etapa 2 - Backend y APIs REST con FastAPI
+- **Progreso:** Etapa 1 completada
 
 ---
 
 ## 🗺️ Etapas del Plan
 
-### [ ] Etapa 1: Fundamentos de Python y Git
+### [x] Etapa 1: Fundamentos de Python y Git
 - [x] Variables, tipos de datos primitivos (`int`, `float`, `str`, `bool`) y mutabilidad
 - [x] Colecciones y estructuras de datos (`list`, `dict`, `set`, `tuple`)
 - [x] Control de flujo (`if`, `elif`, `else`, bucles `for`, `while`)
 - [x] Funciones, alcance de variables (scope), argumentos (`*args`, `**kwargs`) y type hints
 - [x] Programación Orientada a Objetos (POO): Clases, herencia, encapsulamiento, métodos mágicos
 - [x] Manejo de excepciones y archivos
-- [ ] Fundamentos de Git: commits, ramas, merge y buenas prácticas
+- [x] Fundamentos de Git: commits, ramas, merge y buenas prácticas
 
 ---
 

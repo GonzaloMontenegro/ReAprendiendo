@@ -24,7 +24,7 @@ Este documento registra el progreso a través del plan formativo. Cada etapa deb
 ---
 
 ### [ ] Etapa 2: Backend y APIs REST con FastAPI
-- [ ] Protocolo HTTP, métodos, códigos de estado y diseño de APIs RESTful
+- [x] Protocolo HTTP, métodos, códigos de estado y diseño de APIs RESTful
 - [ ] Introducción a FastAPI y validación de esquemas con Pydantic
 - [ ] Parámetros de ruta, query params y request bodies
 - [ ] Inyección de dependencias (`Depends`) en FastAPI

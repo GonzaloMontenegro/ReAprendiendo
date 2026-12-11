@@ -186,3 +186,33 @@ def inicio():
 ---
 
 *(Iremos agregando Pydantic, parámetros de ruta/query, dependencias, CORS y autenticación a medida que avancemos).*
+
+---
+
+### 3. Pydantic, Parámetros e Inyección de Dependencias (`Depends`)
+- **Path Parameters:** Capturan valores de la URL (`/productos/{producto_id}`).
+- **Query Parameters:** Parámetros opcionales después de `?` (`/productos?limite=10`).
+- **Pydantic (`BaseModel`):** Valida el cuerpo JSON (`Request Body`) en peticiones `POST`/`PUT` y devuelve `422` si el tipo de dato es incorrecto.
+- **Inyección de Dependencias (`Depends`):** Permite reutilizar lógica común (filtros, conexión a BD, autenticación) ejecutando una función auxiliar automáticamente antes del endpoint.
+
+---
+
+### 4. Middleware, CORS y Manejo de Errores (`HTTPException`)
+- **CORS (`CORSMiddleware`):** Permite que un frontend en otro dominio o puerto (ej: React en `localhost:5173`) pueda consumir tu API sin ser bloqueado por el navegador.
+- **`HTTPException`:** Permite responder con códigos de error HTTP reales (`404 Not Found`, `400 Bad Request`, `401 Unauthorized`, etc.) y un mensaje claro en `detail`.
+
+---
+
+### 5. Autenticación, Hashing de Contraseñas y JWT
+- **Hashing:** Transformar una contraseña en una huella irreversible antes de guardarla en la base de datos. Al hacer login, se hashea la entrada y se compara con el hash guardado.
+- **JWT (JSON Web Token):** Token firmado que el servidor entrega tras un login exitoso. El cliente lo envía en el header `Authorization: Bearer <token>` en peticiones futuras para demostrar su identidad.
+
+---
+
+## 🗄️ Etapa 3: Bases de Datos con PostgreSQL y SQL
+
+### 1. Fundamentos de SQL (DDL y DML)
+- **DDL (Definición de estructura):** `CREATE TABLE` define columnas, tipos (`SERIAL`, `VARCHAR`, `NUMERIC`, `INT`) y restricciones (`PRIMARY KEY`, `NOT NULL`, `DEFAULT`).
+- **DML (Manipulación de datos):**
+  - `INSERT INTO tabla (col1, col2) VALUES ('texto', 100);` (en SQL los textos van con comillas simples `'...'`).
+  - `SELECT * FROM tabla WHERE condicion;` para consultar filtrando filas.

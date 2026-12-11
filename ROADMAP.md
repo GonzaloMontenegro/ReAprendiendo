@@ -5,8 +5,8 @@ Este documento registra el progreso a través del plan formativo. Cada etapa deb
 ---
 
 ## 📍 Estado General
-- **Etapa Actual:** Etapa 2 - Backend y APIs REST con FastAPI
-- **Progreso:** Etapa 1 completada
+- **Etapa Actual:** Etapa 3 - Bases de Datos con PostgreSQL y SQLModel/SQLAlchemy
+- **Progreso:** Etapa 2 completada
 
 ---
 
@@ -23,18 +23,18 @@ Este documento registra el progreso a través del plan formativo. Cada etapa deb
 
 ---
 
-### [ ] Etapa 2: Backend y APIs REST con FastAPI
+### [x] Etapa 2: Backend y APIs REST con FastAPI
 - [x] Protocolo HTTP, métodos, códigos de estado y diseño de APIs RESTful
-- [ ] Introducción a FastAPI y validación de esquemas con Pydantic
-- [ ] Parámetros de ruta, query params y request bodies
-- [ ] Inyección de dependencias (`Depends`) en FastAPI
-- [ ] Middleware, CORS y manejo global de errores
-- [ ] Autenticación y autorización (JWT, hashing de contraseñas)
+- [x] Introducción a FastAPI y validación de esquemas con Pydantic
+- [x] Parámetros de ruta, query params y request bodies
+- [x] Inyección de dependencias (`Depends`) en FastAPI
+- [x] Middleware, CORS y manejo global de errores
+- [x] Autenticación y autorización (JWT, hashing de contraseñas)
 
 ---
 
 ### [ ] Etapa 3: Bases de Datos con PostgreSQL y SQLModel/SQLAlchemy
-- [ ] Fundamentos de SQL: DDL, DML, joins, índices y constraints
+- [x] Fundamentos de SQL: DDL, DML, joins, índices y constraints
 - [ ] Modelado relacional y normalización
 - [ ] Conexión a PostgreSQL y uso de un ORM (SQLModel / SQLAlchemy)
 - [ ] Migraciones de esquema con Alembic

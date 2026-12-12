@@ -5,8 +5,8 @@ Este documento registra el progreso a través del plan formativo. Cada etapa deb
 ---
 
 ## 📍 Estado General
-- **Etapa Actual:** Etapa 3 - Bases de Datos con PostgreSQL y SQLModel/SQLAlchemy
-- **Progreso:** Etapa 2 completada
+- **Etapa Actual:** Etapa 4 - Frontend con HTML/CSS, JS/TS, React y Tailwind
+- **Progreso:** Etapa 3 completada
 
 ---
 
@@ -33,17 +33,17 @@ Este documento registra el progreso a través del plan formativo. Cada etapa deb
 
 ---
 
-### [ ] Etapa 3: Bases de Datos con PostgreSQL y SQLModel/SQLAlchemy
+### [x] Etapa 3: Bases de Datos con PostgreSQL y SQLModel/SQLAlchemy
 - [x] Fundamentos de SQL: DDL, DML, joins, índices y constraints
-- [ ] Modelado relacional y normalización
-- [ ] Conexión a PostgreSQL y uso de un ORM (SQLModel / SQLAlchemy)
-- [ ] Migraciones de esquema con Alembic
-- [ ] Operaciones CRUD asíncronas y optimización de consultas
+- [x] Modelado relacional y normalización
+- [x] Conexión a PostgreSQL y uso de un ORM (SQLModel / SQLAlchemy)
+- [x] Migraciones de esquema con Alembic
+- [x] Operaciones CRUD asíncronas y optimización de consultas
 
 ---
 
 ### [ ] Etapa 4: Frontend con HTML/CSS, JS/TS, React y Tailwind
-- [ ] Fundamentos web: DOM, semántica HTML y CSS moderno
+- [x] Fundamentos web: DOM, semántica HTML y CSS moderno
 - [ ] JavaScript moderno (ES6+) y TypeScript estricto (tipado, interfaces, genéricos)
 - [ ] Introducción a React: Componentes, JSX, props y estado con hooks (`useState`, `useEffect`)
 - [ ] Maquetación y diseño utilitario con Tailwind CSS

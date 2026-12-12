@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda</title>
+    <style>
+        /* Dale estilo a .tarjeta:
+           - border: 1px solid #ccc;
+           - border-radius: 8px;
+           - padding: 16px;
+           - max-width: 300px;
+        */
+        .tarjeta {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 16px;
+            max-width: 300px;
+        }
+
+        .formulario {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 300px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <!-- Crea una <section class="tarjeta"> con:
+             1. Un <h2> con el nombre de un producto
+             2. Un <p> con el precio
+             3. Un <button> que diga "Agregar al carrito"
+        -->
+        <section class="tarjeta">
+            <h2>Mouse</h2>
+            <p>2500</p>
+            <button>"Agregar al carrito"</button>
+        </section>
+
+        <form class="formulario">
+            <h3>Nuevo Producto</h3>
+            <label></label>
+            <input type="text" placeholder="Nombre">
+            <label></label>
+            <input type="Number" placeholder="Precio">
+            <button type="submit">Guardar</button>
+        </form>
+    </main>
+</body>
+
+</html>

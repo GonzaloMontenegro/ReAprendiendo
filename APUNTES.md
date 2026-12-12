@@ -216,3 +216,39 @@ def inicio():
 - **DML (Manipulación de datos):**
   - `INSERT INTO tabla (col1, col2) VALUES ('texto', 100);` (en SQL los textos van con comillas simples `'...'`).
   - `SELECT * FROM tabla WHERE condicion;` para consultar filtrando filas.
+
+---
+
+### 2. Modelado Relacional (`FOREIGN KEY`, `INNER JOIN` y `AS`)
+- **Llave Foránea (`REFERENCES`):** Conecta una columna de una tabla con la `PRIMARY KEY` de otra (ej: `categorias_id INT REFERENCES categorias(id)`).
+- **`INNER JOIN`:** Combina filas de dos tablas donde coinciden sus llaves (`ON productos.categorias_id = categorias.id`).
+- **Alias (`AS`):** Renombra una columna en el resultado de un `SELECT` para evitar ambigüedades (ej: `categorias.nombre AS categoria`).
+
+---
+
+### 3. Uso de un ORM con SQLModel
+- **`SQLModel` (`table=True`):** Convierte una clase de Python en una tabla real de la base de datos.
+- **`create_engine` + `SQLModel.metadata.create_all(engine)`:** Conecta con la base de datos y crea las tablas si no existen.
+- **`Session(engine)`:** Abre una sesión de trabajo para agregar objetos (`session.add(obj)`), guardar cambios (`session.commit()`) y hacer consultas (`session.exec(select(Modelo)).all()`).
+
+---
+
+### 4. Migraciones de Esquema con Alembic
+- **Alembic:** Control de versiones para la estructura de la base de datos (permite agregar/modificar columnas sin borrar los datos existentes).
+- **Flujo:** `alembic init alembic` -> `alembic revision --autogenerate -m "mensaje"` -> `alembic upgrade head`.
+
+---
+
+### 5. CRUD Completo (FastAPI + SQLModel)
+- **`Depends(get_session)` con `yield`:** Abre una sesión de base de datos por cada petición HTTP y la cierra automáticamente al terminar.
+- **Create (`POST`):** `session.add(obj)` -> `session.commit()` -> `session.refresh(obj)`.
+- **Read (`GET`):** `session.exec(select(Modelo)).all()` o `session.get(Modelo, id)`.
+- **Delete (`DELETE`):** `session.get(Modelo, id)` -> `if not obj: raise HTTPException(404)` -> `session.delete(obj)` -> `session.commit()`.
+
+---
+
+## 🎨 Etapa 4: Frontend
+
+### 1. Fundamentos Web (HTML Semántico y CSS)
+- **HTML:** Estructura con etiquetas semánticas (`<main>`, `<section>`, `<h2>`, `<p>`, `<button>`).
+- **CSS:** Reglas de estilo por clase (`.tarjeta { border: ...; padding: 16px; }`).

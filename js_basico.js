@@ -8,7 +8,7 @@ const productos = [
 const disponibles = productos.filter(p => p.stock > 0);
 
 // 2. Usa .map() sobre 'disponibles' para obtener solo sus nombres (ej: ["Teclado", "Monitor"])
-const nombresDisponibles = dispobile.map(p => p.nombre)
+const nombresDisponibles = disponibles.map(p => p.nombre);
 
 // 3. Imprime el resultado
 console.log(nombresDisponibles);
